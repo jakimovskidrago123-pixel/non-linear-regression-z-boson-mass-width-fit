@@ -27,6 +27,6 @@ Python, NumPy, SciPy, Matplotlib
 ---
 
 ### Files
-- `analysis.py` — main analysis code
+- `non-linear regression z bozon.py` — main analysis code
 - `z_boson_data_1.csv`
 - `z_boson_data_2.csv`
